@@ -1,7 +1,6 @@
-# Proyecto-7-Explorando-drivers-de-comportamiento-en-NovaRetail
+## Factores de comportamiento del cliente asociados con el ingreso anual
 
-🎯 Objetivo del proyecto
-
+### 🎯 Objetivo del proyecto
 NovaRetail+ es una plataforma de comercio electrónico en Latinoamérica con millones de usuarios. Para el cierre de 2024, el equipo de Crecimiento y Retención buscó responder la siguiente pregunta de negocio:
 - ¿Qué factores del comportamiento del cliente están más fuertemente asociados con el ingreso anual generado (ingreso_anual)?
 
@@ -10,7 +9,7 @@ Este proyecto desarrolla un análisis exploratorio de datos (EDA) de tipo correl
 - Identificar y cuantificar relaciones entre variables de comportamiento del cliente (visitas, compras, publicidad dirigida, satisfacción, membresía premium, dispositivo, región) y el ingreso_anual que generan para la empresa.
 - Traducir los hallazgos estadísticos en implicaciones de negocio accionables, documentando explícitamente qué se puede y qué no se puede afirmar con este tipo de análisis (correlación ≠ causalidad).
 
-📊 Dataset utilizado
+### 📊 Dataset utilizado
 - Archivo: novaretail_comportamiento_clientes_2024.csv
 - Registros: 15,000 clientes, sin valores nulos. Columnas (12):
 
@@ -28,8 +27,7 @@ Columna —	Descripción
 - region	— Región geográfica del cliente (norte, sur, este, oeste)
 - ingreso_anual	Métrica principal — ingreso (revenue) generado por el cliente para la empresa
 
-🔍 Etapas del análisis
-
+### 🔍 Etapas del análisis
 El notebook S8_Student_Version-Project-NovaRetail.ipynb está organizado en 6 secciones:
 
 1. Cargar y explorar el dataset: carga del CSV, revisión de tipos de datos, valores faltantes y rangos generales.
@@ -51,8 +49,7 @@ El notebook S8_Student_Version-Project-NovaRetail.ipynb está organizado en 6 se
 
 - Librerías utilizadas: pandas, numpy, seaborn, matplotlib, scipy.stats (pointbiserialr, chi2_contingency).
 
-▶️ Cómo ejecutar el notebook
-
+### ▶️ Cómo ejecutar el notebook
 Opción recomendada: Google Colab
 
 Abre Google Colab.
@@ -61,6 +58,5 @@ Abre Google Colab.
 - Ajusta la ruta de carga del CSV en la celda correspondiente si es necesario (por ejemplo, pd.read_csv("novaretail_comportamiento_clientes_2024.csv")).
 - Ejecuta las celdas en orden: Entorno de ejecución > Ejecutar todas.
 
-⚠️ Nota metodológica
-
+### ⚠️ Nota metodológica
 Este es un análisis correlacional, no causal. Salvo en el caso de compras_mes → ingreso_anual (donde la relación es causal por definición de negocio, ya que el revenue se genera a partir de las compras), el resto de asociaciones encontradas no deben interpretarse como relaciones de causa-efecto sin validación adicional (por ejemplo, mediante experimentos controlados A/B).
